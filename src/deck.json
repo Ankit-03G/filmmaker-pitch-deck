@@ -1,0 +1,14 @@
+{
+ "title": "OpenDirector for AI Filmmakers",
+ "meta": "OpenDirector · For AI filmmakers · Dec 2026",
+ "order": ["fcover","about","models","price","film","series","pipeline","blocking","claude","learn","start"],
+ "sections": [
+  {"name": "Intro", "start": "fcover"},
+  {"name": "Who we are", "start": "about"},
+  {"name": "Why OpenDirector", "start": "models"},
+  {"name": "Made on OpenDirector", "start": "film"},
+  {"name": "How you work", "start": "series"},
+  {"name": "Learn", "start": "learn"},
+  {"name": "Get started", "start": "start"}
+ ]
+}
